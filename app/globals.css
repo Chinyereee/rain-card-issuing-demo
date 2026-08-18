@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background-color: #FAFAF9;
+  background-image:
+    linear-gradient(#12151B0a 1px, transparent 1px),
+    linear-gradient(90deg, #12151B0a 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+::selection {
+  background: #FF3366;
+  color: #FAFAF9;
+}
+
+.status-dot {
+  box-shadow: 0 0 0 3px rgba(255, 51, 102, 0.15);
+}
